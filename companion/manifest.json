@@ -1,0 +1,27 @@
+{
+	"$schema": "../node_modules/@companion-module/base/assets/manifest.schema.json",
+	"type": "connection",
+	"id": "newtek-ndistudiomonitor",
+	"name": "newtek-ndistudiomonitor",
+	"shortname": "NDIMonitor",
+	"description": "Controls NDI Studio Monitor through its web control page",
+	"version": "0.0.0",
+	"license": "MIT",
+	"repository": "git+https://github.com/bitfocus/companion-module-newtek-ndistudiomonitor.git",
+	"bugs": "https://github.com/bitfocus/companion-module-newtek-ndistudiomonitor/issues",
+	"maintainers": [
+		{
+			"name": "Alberto Righetto"
+		}
+	],
+	"runtime": {
+		"type": "node26",
+		"api": "nodejs-ipc",
+		"apiVersion": "0.0.0",
+		"entrypoint": "../src/main.js"
+	},
+	"legacyIds": [],
+	"manufacturer": "NewTek",
+	"products": ["NDI Studio Monitor"],
+	"keywords": ["Video", "Software"]
+}
